@@ -143,7 +143,7 @@
     },
     "unslop": {
       "source": "backnotprop/pstack",
-      "commit": "10a29379878504c75efb8ccefa8a2c06d2376341",
+      "commit": "a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd",
       "sourceType": "github",
       "skillPath": "skills/unslop/SKILL.md",
       "computedHash": "16b4c6af803d25028b40af775bc42a1c9ce85c741c7d117054c781f8e40d6f47"

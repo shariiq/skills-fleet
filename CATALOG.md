@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | [bro](https://github.com/backnotprop/pstack/blob/10a29379878504c75efb8ccefa8a2c06d2376341/skills/bro/SKILL.md) | Restate the last message in plain human language, with no jargon. | `—` |
 | [typescript-best-practices](https://github.com/backnotprop/pstack/blob/10a29379878504c75efb8ccefa8a2c06d2376341/skills/typescript-best-practices/SKILL.md) | TypeScript best practices. Use when reading or editing any .ts or .tsx file. | `—` |
-| [unslop](https://github.com/backnotprop/pstack/blob/10a29379878504c75efb8ccefa8a2c06d2376341/skills/unslop/SKILL.md) | Cut AI tells from any writing. | `—` |
+| [unslop](https://github.com/backnotprop/pstack/blob/a9eca6cadf8a4f78eae1e8979bee5570e3ed89fd/skills/unslop/SKILL.md) | Cut AI tells from any writing. | `—` |
 
 ## custom
 - **Location**: `skills/custom/`
