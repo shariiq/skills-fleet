@@ -517,6 +517,15 @@ function checkStatus(): void {
   console.log("");
 }
 
+function hasStagedChanges(): boolean {
+  const diff = runGit(["diff", "--cached", "--quiet"], {
+    cwd: ROOT_DIR,
+    capture: true,
+    allowFailure: true,
+  });
+  return diff.status !== 0;
+}
+
 function syncFleet(args: string[]): void {
   const shouldUpdate = args.includes("--update");
   const noPush = args.includes("--no-push");
@@ -558,15 +567,30 @@ function syncFleet(args: string[]): void {
   const hasChanges = statusRes.stdout.trim().length > 0;
 
   if (hasChanges && !noPush) {
-    console.log("Committing and pushing fleet changes:");
+    console.log("Fleet working tree changes:");
     console.log(statusRes.stdout.trimEnd());
     runGit(["add", "-A"], { cwd: ROOT_DIR });
-    runGit(["commit", "-m", commitMessage], { cwd: ROOT_DIR });
-    if (hasUpstream) {
-      runGit(["push"], { cwd: ROOT_DIR });
-      console.log("\nSynced and pushed to git remote.");
+    if (!hasStagedChanges()) {
+      // Line-ending-only churn (CRLF working trees on Windows) stages to
+      // nothing, which would make `git commit` fail with "nothing to commit,
+      // working tree clean". Renormalize the index so the checkout stops
+      // reporting phantom modifications, then re-check.
+      runGit(["add", "--renormalize", "."], { cwd: ROOT_DIR });
+    }
+
+    if (!hasStagedChanges()) {
+      console.log(
+        "\nNothing staged after line-ending normalization (working tree already matches HEAD).",
+      );
+      console.log("Skipped commit; line endings in the checkout were normalized.");
     } else {
-      console.log("\nCommitted locally (no remote tracking branch to push).");
+      runGit(["commit", "-m", commitMessage], { cwd: ROOT_DIR });
+      if (hasUpstream) {
+        runGit(["push"], { cwd: ROOT_DIR });
+        console.log("\nSynced and pushed to git remote.");
+      } else {
+        console.log("\nCommitted locally (no remote tracking branch to push).");
+      }
     }
   } else if (hasChanges) {
     console.log("Local changes present (--no-push set; skipping commit/push).");

@@ -1,0 +1,7 @@
+# Keep text files LF in the working tree on every platform.
+#
+# Without this, Git for Windows (core.autocrlf=true by default) checks files
+# out as CRLF while the fleet scripts rewrite them with LF. Those files then
+# show as modified, but `git add` normalizes them back to LF and stages
+# nothing, so `git commit` fails with "nothing to commit, working tree clean".
+* text=auto eol=lf
