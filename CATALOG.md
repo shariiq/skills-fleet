@@ -28,7 +28,7 @@
 
 | Skill | Description | Argument Hint |
 | --- | --- | --- |
-| [orchestrate-workers](./skills/custom/orchestrate-workers/SKILL.md) | In T3 Code, run a multi-step task with the main model writing the spec and tickets, making the valuable decisions and... | `—` |
+| [orchestrate-workers](./skills/custom/orchestrate-workers/SKILL.md) | Run a multi-ticket build as the expensive orchestrator model. Write the spec and tickets, delegate implementation to... | `—` |
 | [webperf](./skills/custom/webperf/SKILL.md) | Run a web performance audit on Core Web Vitals, loading, rendering, and network optimization via the web-performance-... | `[optional path, url, or component]` |
 
 ## felipebasurto/unslop-ui

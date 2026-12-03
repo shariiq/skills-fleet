@@ -106,7 +106,7 @@
     },
     "orchestrate-workers": {
       "source": "custom",
-      "description": "In T3 Code, run a multi-step task with the main model writing the spec and tickets, making the valuable decisions and verifying, while cheaper worker models implement in persistent T3 sessions it steers and critiques. Use when the user names orchestrate-workers or asks to delegate implementation to a cheaper model (\"have DeepSeek/Haiku/Sonnet implement it, you plan and verify\"). Not for tasks that are a single ticket or under about 100 changed lines (unless the user names this skill), and not for exploratory or ambiguous work where the spec cannot be written up front."
+      "description": "Run a multi-ticket build as the expensive orchestrator model. Write the spec and tickets, delegate implementation to cheap worker sessions in parallel lanes, verify every diff yourself, merge, then finish with an adversarial review. Use whenever the user says orchestrate, delegate, fan out, split into tickets or lanes, use workers, or hands over a feature, refactor or migration too big for one small change (more than one ticket, or over ~100 lines), even if they never say \"orchestrate\". Skip for a single small change."
     },
     "performance-optimization": {
       "source": "addyosmani/agent-skills",
