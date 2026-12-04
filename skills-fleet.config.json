@@ -8,6 +8,11 @@
         "performance-optimization"
       ]
     },
+    "anthropics/skills": {
+      "skills": [
+        "frontend-design"
+      ]
+    },
     "backnotprop/pstack": {
       "skills": [
         "bro",
@@ -73,6 +78,10 @@
     "domain-modeling": {
       "source": "mattpocock/skills",
       "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR."
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
     },
     "gemini-frontend-design": {
       "source": "google-gemini/demolab",

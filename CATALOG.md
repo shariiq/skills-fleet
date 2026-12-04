@@ -2,7 +2,7 @@
 
 > Managed AI agent skills registry grouped by source.
 
-**Total**: 24 skills across 6 sources.
+**Total**: 25 skills across 7 sources.
 
 ## addyosmani/agent-skills
 - **Repository**: [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
@@ -11,6 +11,14 @@
 | Skill | Description | Argument Hint |
 | --- | --- | --- |
 | [performance-optimization](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/performance-optimization/SKILL.md) | Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements... | `—` |
+
+## anthropics/skills
+- **Repository**: [github.com/anthropics/skills](https://github.com/anthropics/skills)
+- **Total Skills**: 1
+
+| Skill | Description | Argument Hint |
+| --- | --- | --- |
+| [frontend-design](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aes... | `—` |
 
 ## backnotprop/pstack
 - **Repository**: [github.com/backnotprop/pstack](https://github.com/backnotprop/pstack)
