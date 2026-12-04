@@ -49,7 +49,6 @@
         "tdd",
         "to-spec",
         "to-tickets",
-        "triage",
         "writing-for-agents"
       ]
     }
@@ -131,10 +130,6 @@
     "to-tickets": {
       "source": "mattpocock/skills",
       "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker)."
-    },
-    "triage": {
-      "source": "mattpocock/skills",
-      "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
     },
     "typescript-best-practices": {
       "source": "backnotprop/pstack",

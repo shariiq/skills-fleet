@@ -2,7 +2,7 @@
 
 > Managed AI agent skills registry grouped by source.
 
-**Total**: 25 skills across 6 sources.
+**Total**: 24 skills across 6 sources.
 
 ## addyosmani/agent-skills
 - **Repository**: [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
@@ -49,7 +49,7 @@
 
 ## mattpocock/skills
 - **Repository**: [github.com/mattpocock/skills](https://github.com/mattpocock/skills)
-- **Total Skills**: 17
+- **Total Skills**: 16
 
 | Skill | Description | Argument Hint |
 | --- | --- | --- |
@@ -68,5 +68,4 @@
 | [tdd](https://github.com/mattpocock/skills/blob/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f/skills/engineering/tdd/SKILL.md) | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refact... | `—` |
 | [to-spec](https://github.com/mattpocock/skills/blob/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f/skills/engineering/to-spec/SKILL.md) | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis o... | `—` |
 | [to-tickets](https://github.com/mattpocock/skills/blob/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f/skills/engineering/to-tickets/SKILL.md) | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edge... | `—` |
-| [triage](https://github.com/mattpocock/skills/blob/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f/skills/engineering/triage/SKILL.md) | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write... | `—` |
 | [writing-for-agents](https://github.com/mattpocock/skills/blob/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f/skills/productivity/writing-for-agents/SKILL.md) | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. | `—` |

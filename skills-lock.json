@@ -1,4 +1,5 @@
 {
+  "version": 2,
   "skills": {
     "bro": {
       "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
@@ -126,13 +127,6 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
-    "triage": {
-      "commit": "793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
-      "computedHash": "4342a07c9ebe0696713ec93a883c46e56503a587a34d824fabab5ca61e3bdfbb",
-      "skillPath": "skills/engineering/triage/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github"
-    },
     "typescript-best-practices": {
       "commit": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
       "computedHash": "564c9de7156671d091801311af1bff19dabdcac091d1b159a1a82b8f2f5712d6",
@@ -161,6 +155,5 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     }
-  },
-  "version": 2
+  }
 }
