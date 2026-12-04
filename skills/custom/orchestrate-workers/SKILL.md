@@ -1,7 +1,6 @@
 ---
 name: orchestrate-workers
 description: Run a multi-ticket build as the expensive orchestrator model. Write the spec and tickets, delegate implementation to cheap worker sessions in parallel lanes, verify every diff yourself, merge, then finish with an adversarial review. Use whenever the user says orchestrate, delegate, fan out, split into tickets or lanes, use workers, or hands over a feature, refactor or migration too big for one small change (more than one ticket, or over ~100 lines), even if they never say "orchestrate". Skip for a single small change.
-disable-model-invocation: true
 ---
 
 # Orchestrate Workers
