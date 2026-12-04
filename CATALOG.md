@@ -36,7 +36,7 @@
 
 | Skill | Description | Argument Hint |
 | --- | --- | --- |
-| [orchestrate-workers](./skills/custom/orchestrate-workers/SKILL.md) | Run a multi-ticket build as the expensive orchestrator model. Write the spec and tickets, delegate implementation to... | `—` |
+| [orchestrate-workers](./skills/custom/orchestrate-workers/SKILL.md) | Use when the user says orchestrate, delegate, fan out, use workers, or split into tickets or lanes, or hands over a f... | `—` |
 | [webperf](./skills/custom/webperf/SKILL.md) | Run a web performance audit on Core Web Vitals, loading, rendering, and network optimization via the web-performance-... | `[optional path, url, or component]` |
 
 ## felipebasurto/unslop-ui
