@@ -1,6 +1,7 @@
 ---
 name: orchestrate-workers
 description: Run a multi-ticket build as the orchestrator model. Prove shared seams first, split independent work into parallel worker lanes, verify every diff yourself, merge, then run a frontier adversarial review. Use when the user asks to orchestrate, delegate, fan out, or split into tickets or lanes, or hands over a multi-module feature, refactor, or migration that cleanly partitions into independent lanes. Skip for tightly coupled features or cohesive small-to-medium changes—build those directly, then run a fresh review.
+disable-model-invocation: true
 ---
 
 # Orchestrate Workers
