@@ -66,7 +66,6 @@ Then stop.
 
 ## 6. Verify and merge
 For every `DONE` report:
-- Check the model pin first: `executedModel` must match what you requested. Stop the run on a mismatch (`null` means unreported—record it and continue).
 - Run the ticket's checks yourself.
 - Compare `git status` and `git diff --stat` to the ticket's file list: nothing extra, nothing missing.
 - Read the diff where risk lives: public interfaces, error paths, concurrency, data shapes, exact strings. Always audit the tests for weakened or deleted assertions, skipped cases, trivial mocks, and hardcoded expected values.
