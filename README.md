@@ -28,7 +28,7 @@ skills-fleet/
 Clone the repository and run:
 
 ```bash
-bun run fleet:install:global
+bun run fleet:install
 ```
 
 Or pull remote changes and reconcile your machine in one command:
@@ -75,14 +75,14 @@ Checks upstream repositories for updates to `skills-lock.json`, refreshes metada
 
 ### Sync Across Machines
 ```bash
-bun run sync                   # Pull git, reconcile global skills, push if repo changed
-bun run fleet:sync -- --update # Also check upstream updates before syncing and pushing
-bun run fleet:sync -- --no-push
+bun run sync             # Pull git, reconcile global skills, push if repo changed
+bun run sync -- --update # Also check upstream updates before syncing and pushing
+bun run sync -- --no-push
 ```
 
 ### Clean Up Machine
 ```bash
-bun run fleet:clean:machine    # Remove all fleet-managed skills globally
-bun run fleet:clean:harnesses  # Remove empty dummy agent directories
-bun run fleet:wipe:machine     # Remove all lock-tracked global skills
+bun run fleet:clean          # Remove all fleet-managed skills globally
+bun run fleet:clean -- --all # Remove all lock-tracked global skills
+bun run scripts/fleet.ts clean-harnesses # Remove empty dummy agent directories
 ```
